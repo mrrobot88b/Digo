@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planejador Financeiro IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': { // Magenta
+                            '50': '#fdf2f8',
+                            '100': '#fce7f3',
+                            '200': '#fbcfe8',
+                            '300': '#f9a8d4',
+                            '400': '#f472b6',
+                            '500': '#ec4899',
+                            '600': '#db2777',
+                            '700': '#be185d',
+                            '800': '#9d174d',
+                            '900': '#831843',
+                            '950': '#500724',
+                        },
+                        'secondary': { // Cyan
+                            '50': '#ecfeff',
+                            '100': '#cffafe',
+                            '200': '#a5f3fc',
+                            '300': '#67e8f9',
+                            '400': '#22d3ee',
+                            '500': '#06b6d4',
+                            '600': '#0891b2',
+                            '700': '#0e7490',
+                            '800': '#155e75',
+                            '900': '#164e63',
+                            '950': '#083344',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+        background-image: url('https://images.unsplash.com/photo-1538370965246-fe2b0d243242?q=80&w=2074&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+    body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(circle, rgba(14, 1, 32, 0.7) 0%, rgba(5, 2, 12, 0.95) 70%);
+        backdrop-filter: blur(2px);
+        z-index: -1;
+    }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.1",
+    "date-fns": "https://aistudiocdn.com/date-fns@^4.1.0"
+  }
+}
+</script>
+</head>
+<body class="bg-slate-950 text-slate-200">
+    <svg width="0" height="0" style="position:absolute;visibility:hidden">
+      <defs>
+        <linearGradient id="tie-dye-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #ec4899" />
+          <stop offset="100%" style="stop-color: #06b6d4" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
